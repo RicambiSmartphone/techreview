@@ -1,4 +1,4 @@
-const CACHE_NAME = "techreview-v2";
+const CACHE_NAME = "techreview-v3";
 const FILES = [
   "./",
   "./index.html",
