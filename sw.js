@@ -1,7 +1,8 @@
-const CACHE_NAME = "techreview-v1";
+const CACHE_NAME = "techreview-v2";
 const FILES = [
   "./",
   "./index.html",
+  "./catalogo-ricambi.png",
   "./style.css",
   "./script.js",
   "./manifest.json",
