@@ -100,3 +100,24 @@ footer small { color: #9fb2ce; }
   font-size: 13px;
   margin-top: 18px;
 }
+
+
+/* Immagini illustrative dei display iPhone 12–17: ritagli dal catalogo fotografico */
+#catalogo .ricambio::before {
+  content: "";
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  margin: 0 0 18px;
+  border-radius: 12px;
+  background-image: url("https://s.alicdn.com/@sc04/kf/H79c71d60e07c447581784264510c88b87.jpg");
+  background-repeat: no-repeat;
+  background-size: 300% 300%;
+  background-color: #fff;
+}
+#catalogo .ricambio:nth-child(1)::before { background-position: 0 50%; }
+#catalogo .ricambio:nth-child(2)::before { background-position: 50% 50%; }
+#catalogo .ricambio:nth-child(3)::before { background-position: 100% 50%; }
+#catalogo .ricambio:nth-child(4)::before { background-position: 0 100%; }
+#catalogo .ricambio:nth-child(5)::before { background-position: 50% 100%; }
+#catalogo .ricambio:nth-child(6)::before { background-position: 100% 100%; }
