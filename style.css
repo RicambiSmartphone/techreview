@@ -86,3 +86,17 @@ footer small { color: #9fb2ce; }
   .hero-azioni .cta { width: 100%; }
   .titolo h2 { font-size: 29px; }
 }
+
+
+/* Prezzi display iPhone nella sezione Ricambi */
+#catalogo .ricambio p strong {
+  display: inline;
+  font-size: 19px;
+  margin: 0;
+  color: var(--blu-scuro);
+}
+#catalogo .nota-prezzi {
+  color: var(--testo);
+  font-size: 13px;
+  margin-top: 18px;
+}
